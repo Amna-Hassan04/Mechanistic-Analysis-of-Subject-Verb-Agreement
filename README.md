@@ -35,6 +35,11 @@ Uses BLiMP minimal-pair dataset for irregular plural subject–verb agreement. C
 
 <img width="619" height="252" alt="image" src="https://github.com/user-attachments/assets/84fbb233-93ed-4056-9a50-12b3926c11f4" />
 
+## Google Colab
+
+You can run this project directly on Google Colab:  
+[Open in Colab](https://colab.research.google.com/drive/134DVyCTzjzi0SR-KxxQfcD-182FzTmEc?usp=sharing)
+
 
 ## References
 
